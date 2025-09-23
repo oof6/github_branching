@@ -41,7 +41,7 @@ import numpy as np
 import pandas as pd
 import seaborn as sns
 
-df = pd.read_csv('./data_1/nhanes_data_17_18.csv', low_memory=False)
+df = pd.read_csv('./data/nhanes_data_17_18.csv', low_memory=False)
 
 ## Handle missings:
 na_vars = np.sum(df.isna(),axis=0)
